@@ -1,0 +1,16 @@
+# Fiachra (Fiki) MacFadden
+
+I’m Fiki, a full stack designer. I design and ship my own iOS apps, building them in SwiftUI with AI coding tools.
+
+Most of my app code lives in private repos, so you’ll find the work itself on my portfolio at [fiachra.io](https://fiachra.io).
+
+## Things I’ve shipped
+
+- [Zhiyin](https://zhiyin.dev) helps you learn Mandarin Chinese through music. It has over 7,000 downloads across more than 90 countries.
+- [Chengyu Calendar](https://chengyucalendar.com) puts one Chinese idiom on your home screen every day.
+- [ibid](https://tryibid.com) is a web browser that lets you highlight, underline and annotate any website.
+- GTA Lion City (working title) is a game for learning the languages of Singapore. It won an award at the Google Gemini Hackathon.
+
+## Elsewhere
+
+You can find me on [LinkedIn](https://www.linkedin.com/in/fiachramacfadden) or at [fiachra.io](https://fiachra.io).
