@@ -9,7 +9,7 @@ Most of my app code lives in private repos, so you’ll find the work itself on 
 - [Zhiyin](https://zhiyin.dev) helps you learn Mandarin Chinese through music. It has over 7,000 downloads across more than 90 countries.
 - [Chengyu Calendar](https://chengyucalendar.com) puts one Chinese idiom on your home screen every day.
 - [ibid](https://tryibid.com) is a web browser that lets you highlight, underline and annotate any website.
-- [GTA Lion City (working title)](https://x.com/fikimacfadden/status/2133035882479530005) is a game for learning the languages of Singapore. It won an award at the Google Gemini Hackathon.
+- [GTA Lion City (working title)](https://x.com/fikimacfadden/status/2133035882479530005) is a game for learning the languages of Singapore. It won a prize at the Google Gemini Hackathon in Singapore, December 2026.
 
 ## Elsewhere
 
