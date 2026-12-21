@@ -1,12 +1,14 @@
 # Fiachra (Fiki) MacFadden
 
-I’m Fiki, a full stack designer based in Singapore. I love building things that are both useful and beautiful.
+Hi I’m Fiki, a full stack designer.
 
-I’ve worked on web and mobile products within teams. Independently, I design, develop and distribute my own apps in language learning, web browsing and game development.
+I love building things that are both useful and beautiful, and I’m obsessed with how much further AI is allowing me to take that as a non-technical designer.
 
-In November 2026 I was one of 15 indie hackers invited to a week-long residency hosted by Stripe in Bali. I also speak regularly at design and developer events in Singapore.
+I’ve worked on web and mobile products within teams and, independently, have designed, developed and distributed my own apps in language learning, web browsing and game development.
 
-Most of my code lives in private repos, so the work itself is on my portfolio at [fiachra.io](https://fiachra.io).
+I also enjoy building in public and speaking at events and conferences.
+
+Most of my code lives in private repos, so you can read more about my work at [fiachra.io](https://fiachra.io).
 
 ## Elsewhere
 
