@@ -1,6 +1,6 @@
 # Fiachra (Fiki) MacFadden
 
-I’m Fiki, a full stack designer. I design and ship a number of apps, focusing mostly on iOS apps, building them in SwiftUI with AI coding tools.
+I’m Fiki, a full stack designer. I design and ship a number of apps, mostly though not exclusively iOS apps, building them in SwiftUI with AI coding tools.
 
 Most of my app code lives in private repos, so you’ll find the work itself on my portfolio at [fiachra.io](https://fiachra.io).
 
